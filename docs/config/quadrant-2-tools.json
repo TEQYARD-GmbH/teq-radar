@@ -325,6 +325,34 @@
       "active": true,
       "moved": 2,
       "link": "https://helm.sh/"
+    },
+    {
+      "label": "React Testing Library",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://testing-library.com/docs/react-testing-library/intro/"
+    },
+    {
+      "label": "Style Dictionary",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://styledictionary.com/"
+    },
+    {
+      "label": "Grafana Loki",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://grafana.com/oss/loki/"
+    },
+    {
+      "label": "Certbot",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://certbot.eff.org/"
     }
   ]
 }
