@@ -209,6 +209,48 @@
       "active": true,
       "moved": 2,
       "link": "https://reactrouter.com/"
+    },
+    {
+      "label": "Node.js",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://nodejs.org/"
+    },
+    {
+      "label": "Hibernate",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://hibernate.org/"
+    },
+    {
+      "label": "shadcn/ui",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://ui.shadcn.com/"
+    },
+    {
+      "label": "Hugging Face Transformers",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://huggingface.co/docs/transformers"
+    },
+    {
+      "label": "Tauri",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://tauri.app/"
+    },
+    {
+      "label": "Express",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://expressjs.com/"
     }
   ]
 }
