@@ -293,6 +293,48 @@
       "active": true,
       "moved": 0,
       "link": "https://kotlinlang.org/"
+    },
+    {
+      "label": "IfcOpenShell",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://ifcopenshell.org"
+    },
+    {
+      "label": "Go",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://go.dev"
+    },
+    {
+      "label": "LiteLLM",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://www.litellm.ai"
+    },
+    {
+      "label": "Celery",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://docs.celeryq.dev"
+    },
+    {
+      "label": "Vue.js",
+      "ring": 1,
+      "active": true,
+      "moved": 2,
+      "link": "https://vuejs.org"
+    },
+    {
+      "label": "Prisma",
+      "ring": 1,
+      "active": true,
+      "moved": 2,
+      "link": "https://www.prisma.io"
     }
   ]
 }

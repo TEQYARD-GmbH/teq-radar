@@ -374,6 +374,34 @@
       "active": true,
       "moved": 0,
       "link": "https://wiremock.org/"
+    },
+    {
+      "label": "JaCoCo",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://www.jacoco.org/jacoco/"
+    },
+    {
+      "label": "Spotless",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://github.com/diffplug/spotless"
+    },
+    {
+      "label": "SQLite",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://sqlite.org"
+    },
+    {
+      "label": "PostHog",
+      "ring": 0,
+      "active": true,
+      "moved": 2,
+      "link": "https://posthog.com"
     }
   ]
 }
